@@ -1,0 +1,1 @@
+editAppName(AInfo["Name of Event"]);

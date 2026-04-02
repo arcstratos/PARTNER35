@@ -1,0 +1,1 @@
+updateFee("LIC_050", "LIC_BUSINESS_GENERAL", "FINAL", AInfo["Number of Employees"]-1, "Y");

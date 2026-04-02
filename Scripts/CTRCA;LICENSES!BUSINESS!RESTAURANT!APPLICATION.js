@@ -1,0 +1,1 @@
+editAppName(AInfo["Legal Business Name"]);
